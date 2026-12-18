@@ -137,10 +137,10 @@ public class RegenerationListener implements Listener {
         int x = block.getX();
         int z = block.getZ();
 
-        int minX = 159;
+        int minX = 156;
         int maxX = 167;
-        int minZ = -433;
-        int maxZ = -411;
+        int minZ = -434;
+        int maxZ = -412;
 
         if (x < minX || x > maxX || z < minZ || z > maxZ) {
             return;
