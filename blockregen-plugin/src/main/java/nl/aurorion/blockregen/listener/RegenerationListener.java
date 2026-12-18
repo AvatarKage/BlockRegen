@@ -134,6 +134,18 @@ public class RegenerationListener implements Listener {
             return;
         }
 
+        int x = block.getX();
+        int z = block.getZ();
+
+        int minX = 159;
+        int maxX = 167;
+        int minZ = -433;
+        int maxZ = -411;
+
+        if (x < minX || x > maxX || z < minZ || z > maxZ) {
+            return;
+        }
+
         if (XMaterial.matchXMaterial(item) != XMaterial.BRUSH) {
             return;
         }
